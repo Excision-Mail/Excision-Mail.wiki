@@ -51,6 +51,10 @@ ansimail daily-report
 ```
 ansimail ensure-dkim
 ```
+* `ensure-gpg`: Creates the gpg heirarchy for the domain. If for some reason you messed up while installing a public certificate manually you can use this to fix the permissions of the base configuration. It regenerates the heirarchy, so that you have a valid working WKD. But it doesn't fix any other files and permissions that you installed manually.
+```
+ansimail ensure-gpg
+```
 * `fix-perms`: Fixes the permissions of all AnsiMail related folders, as the whole system is managed by an unprivileged account.
 ```
 ansimail fix-perms

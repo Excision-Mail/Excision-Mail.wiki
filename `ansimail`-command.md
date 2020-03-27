@@ -17,10 +17,8 @@ ansimail <sub-command> [options]
 Possible sub-commands:
 * `virtual-regen`: Regenerate the user database in a way which can now be loaded by all OpenBSD services.
    * **NOTE**: It is very important that you run the `userdb-check` before running this command, as this one assumes that your whole system is currently sane.
-   * Currently you still need to manually restart the services, this will be changed as more features are added.
 ```
 ansimail virtual-regen
-rcctl restart smtpd dovecot
 ```
 * `userdb-check`: A very important tool that can save your hide countless times. This is a tool to be run prior to `virtual-regen` as this checks for inconsistencies in the users subsystem.
    * It performs multiple checks of various forms: alias duplication, password existences, inconsistent user existence without password, inconsistent password existence without users.

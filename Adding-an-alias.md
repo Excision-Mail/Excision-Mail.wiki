@@ -15,7 +15,6 @@ ansimail add-alias "alias@domain.tld" "user@domain.tld"
 3. Activate the new alias
 ```
 ansimail virtual-regen
-rcctl restart smtpd dovecot
 ```
 
 As easy as 1, 2, 3.

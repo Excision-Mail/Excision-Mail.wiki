@@ -14,6 +14,7 @@ TTL is the default ttl you would like to put, in AnsiMail it is set as `10800`.
 autoconfig.sdomain.xyz.          TTL IN CNAME ansimail.pdomain.abc.
 autodiscover.sdomain.xyz.        TTL IN CNAME ansimail.pdomain.abc.
 wkd.sdomain.xyz.                 TTL IN CNAME ansimail.pdomain.abc.
+mta-sts.sdomain.xyz.             TTL IN CNAME ansimail.pdomain.abc.
 imap.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.
 pop3.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.
 smtp.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.

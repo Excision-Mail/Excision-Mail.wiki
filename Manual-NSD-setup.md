@@ -28,6 +28,7 @@ This tells the world that the mail for `sdomain.xyz` is handled by `ansimail.pdo
 ```
 sdomain.xyz.                     TTL IN TXT "v=spf1 mx:pdomain.abc -all"
 _dmarc.sdomain.xyz.              TTL IN TXT "v=DMARC1;p=reject;pct=100;rua=mailto:dmarcreports@pdomain.abc"
+_smtp._tls.sdomain.xyz.          TTL IN TXT "v=TLSRPTv1;rua=mailto:tlsreports@pdomain.abc;"
 ansimail._domainkey.sdomain.xyz. TTL IN TXT "v=DKIM1;k=rsa;p={ANSIMAILKEY}"
 ```
 where `{ANSIMAILKEY}` is the key stored in `/etc/ansimail/dkim/ansimail.pdomain.abc.pub` and `/etc/ansimail/dkim/ansimail.pdomain.abc.txt`.
@@ -44,4 +45,12 @@ _imaps._tcp.sdomain.xyz.         TTL IN SRV 0 1 993 imap.sdomain.xyz.
 _pop3s._tcp.sdomain.xyz.         TTL IN SRV 0 1 995 pop3.sdomain.xyz.
 _imap._tcp.sdomain.xyz.          TTL IN SRV 0 0 0   .                   (OPTIONAL, depending on DNS provider compatibility)
 _pop3._tcp.sdomain.xyz.          TTL IN SRV 0 0 0   .                   (OPTIONAL, depending on DNS provider compatibility)
+```
+##### SRV records for setting up openpgpkey using GnuPG
+```
+_openpgpkey._tcp.sdomain.xyz.    TTL IN SRV 0 0 443 wkd.sdomain.xyz.
+```
+##### SRV records for autodiscover in Microsoft
+```
+_autodiscover._tcp.sdomain.xyz.  TTL IN SRV 0 0 443 autodiscover.sdomain.xyz.
 ```

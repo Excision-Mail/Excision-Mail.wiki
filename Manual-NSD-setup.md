@@ -19,7 +19,7 @@ imap.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.
 pop3.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.
 smtp.sdomain.xyz.                TTL IN CNAME ansimail.pdomain.abc.
 ```
-#### MX records for `sdomain.xyz`
+##### MX records for `sdomain.xyz`
 ```
 @                                TTL IN MX 0 ansimail.pdomain.abc.
 ```

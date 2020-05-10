@@ -7,7 +7,7 @@ First let us look at the big picture of the stealth master configuration of a DN
 |    (SMALL)      |    NOTIFY        |     (MEDIUM)        |   (internal) |    (LARGE)        |
 |    Personal     | ---------------> |     Secondary DNS   |<------------>|   Public facing   |
 |      VPS        | <--------------- |       server IP     |              |     DNS server    |
-|     [ip1]       |    XFER request  |       [ip2]         |              |      [ip3]        |
+|     [ip1]       |    AXFR request  |       [ip2]         |              |      [ip3]        |
 -------------------                  -----------------------              ---------------------
        |                                                                            ^  |
        ---------------------------------------------------                          |  |
@@ -52,8 +52,8 @@ It is done via other medium sized servers, which are called secondary nameserver
 The second method is called the NOTIFY from your VPS to the secondary DNS.  
 Hence it is vital to get the DNS service from a provider who supports the NOTIFY protocol.
 
-The query made by the secondary nameserver is called a **zone transfer, XFER,** query, wherein it asks your VPS for the full zone file of the domain.  
-This method to query for the zone file of a domain from a computer has been exploited to do DDOS attacks and needs carefuly adjustment to only allow certain IPs to make XFER requests.  
+The query made by the secondary nameserver is called a **zone transfer, AXFR,** query, wherein it asks your VPS for the full zone file of the domain.  
+This method to query for the zone file of a domain from a computer has been exploited to do DDOS attacks and needs carefuly adjustment to only allow certain IPs to make AXFR requests.  
 
 Now the DNS providers secondary nameserver will take your zone file and then update the public facing nameservers fairly soon (typically <5 mins).
 
@@ -68,7 +68,7 @@ None of the users ever know that the actual authoritative information is coming 
 #### AnsiMail setup
 AnsiMail does this automatically provided that you give the ip2 and ip3 in the configuration.
 
-ip2 - This is the address that is allowed to make XFER requests and also the address that NOTIFYs are sent to
+ip2 - This is the address that is allowed to make AXFR requests and also the address that NOTIFYs are sent to
 ip3 - This is added in the zone file for a cross check with your registrar to make sure that the proper nameservers are used.
 
 Typically, when you buy a DNS service, they will have the information of the public facing nameservers and the secondary namerservers, somewhere in their web ui.  Just take the two lists of ip addresses and add them in the appropriate place in the vars.yml file.

@@ -27,7 +27,7 @@ DNS is the method to translate a name of the form `https://openbsd.org` to an ip
 
 ## DNS flow overview
 
-A user does not necessarily story all the translation information in their local server.  
+A user does not necessarily store all the translation information in their local server.  
 The way a user gets this translation is by querying **primary nameservers** of the domain and making query for the ip of the domain.  
 
 #### Primary nameservers

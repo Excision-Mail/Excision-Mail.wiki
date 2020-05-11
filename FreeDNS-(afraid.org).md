@@ -2,7 +2,7 @@
 Example setup for stealth master configuration using freedns.afraid.org
 
 ### FreeDNS configuration
-First make an account on FreeDNS and then go to [add backup dns](https://freedns.afraid.org/secondary/add.php):
+First make an account on FreeDNS and then go to add backup dns: https://freedns.afraid.org/secondary/add.php
 
 ![freedns add backup dns](https://raw.githubusercontent.com/AnsiMail/AnsiMail/master/images/freedns_secondary_add.png)
 
